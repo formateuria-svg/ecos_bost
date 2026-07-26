@@ -21,7 +21,6 @@
     "leaflet": "^1.9.4",
     "recharts": "^2.12.7",
     "date-fns": "^4.0.0",
-    "date-fns/locale": "latest"
   },
   "devDependencies": {
     "@types/node": "^20.11.18",
