@@ -20,7 +20,7 @@
     "react-leaflet": "^4.2.1",
     "leaflet": "^1.9.4",
     "recharts": "^2.12.7",
-    "date-fns": "^4.0.0",
+    "date-fns": "^4.0.0"
   },
   "devDependencies": {
     "@types/node": "^20.11.18",
